@@ -1,7 +1,7 @@
 #**What is Weird Side of YouTube?**
 This project was created as a project for the Rensselaer Center for Open Source Software RCOS. Our group of developers set out to create a website that will serve users strange videeos from the "weird side of youtube". Users can request a range of videos using our api, as well as view the strange videos on the live site!
 
-##Live demo
+###Live demo
 [www.weirdtube.wtf](http://www.weirdtube.wtf/)
 
 #**What is Weird Side of YouTube for?**
