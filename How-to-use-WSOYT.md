@@ -1,9 +1,11 @@
-# Main Page
+#A simple tutorial of how to use WSOYT
+
+## Main Page
 ![](https://github.com/mmetro/WeirdSideofYouTube/blob/master/images/Main.jpg)
-## This is the main page.
-> 1. Navi Bar: Navigate through other pages (Log In, Register, About)
-2. Display: Simply Weird videos!
-3. Next Button: Skip to next weird video
+> This is the main page.
+ 1. Navi Bar: Navigate through other pages (Log In, Register, About)
+ 2. Display: Simply Weird videos!
+ 3. Next Button: Skip to next weird video
 
 # Register/Log In
 ![](https://github.com/mmetro/WeirdSideofYouTube/blob/master/images/regi.jpg)
