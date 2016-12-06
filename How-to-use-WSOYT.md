@@ -1,4 +1,4 @@
-[Heading](Page## Main page) 
+[Heading](## Main page) 
 
 
 ## Main Page
