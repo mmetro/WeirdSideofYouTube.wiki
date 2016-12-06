@@ -1,5 +1,3 @@
-[admin](# admin) 
-
 
 ## Main Page
 ![](https://github.com/mmetro/WeirdSideofYouTube/blob/master/images/Main.jpg)
