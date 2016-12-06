@@ -1,4 +1,4 @@
-[Heading](## admin) 
+[admin](.# admin) 
 
 
 ## Main Page
