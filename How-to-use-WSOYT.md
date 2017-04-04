@@ -39,4 +39,4 @@
  5. Open node.js command line and get into cloned repository. (ex. cd documents\wysot)
  6. Once in the correct folder, type 'npm install' to install all dependencies
  7. Type in command line 'node app.js'
- 8. If doesn't work, try adding video using add_video.js file in tools folder. (Trying to fix issue of server not working when there are no videos in the database on start.)
+ 8. If it doesn't work, try adding a video or two using add_video.js file in tools folder. (Trying to fix issue of server not working when there are no videos in the database on start.)
