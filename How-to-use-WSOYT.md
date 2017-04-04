@@ -29,3 +29,14 @@
 ![](https://github.com/mmetro/WeirdSideofYouTube/blob/master/images/about.jpg)
 > This page is about the WSOYT team.
  * Simply about us page
+
+## Running Server Locally
+> This page is about running the server locally
+ 1. Clone this Repository.
+ 2. Install [MongoDB](https://www.mongodb.com/) and [nodeJS](https://nodejs.org/en/)
+ 3. Create a new folder ( C:\data\db )
+ 4. Start MongoDB server in command prompt. Enter " C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe "
+ 5. Open node.js command line and get into cloned repository. (ex. cd documents\wysot)
+ 6. Once in the correct folder, type 'npm install' to install all dependencies
+ 7. Type in command line 'node app.js'
+ 8. If doesn't work, try adding video using add_video.js file in tools folder.
